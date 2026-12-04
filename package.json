@@ -1,0 +1,9 @@
+{
+  "name": "sol-tomorrow-ono10",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One sharp SOL price call for tomorrow (5 Dec 2026): a tight range, a real market driver, and a checkable invalidation level.",
+  "engines": {
+    "node": ">=22"
+  }
+}
